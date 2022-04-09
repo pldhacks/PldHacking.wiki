@@ -1,4 +1,4 @@
-# How to boot linux on the pld??
+# A step-by-step tutorial to boot linux on the PLD!
 ## Disclaimer
 Be prepared to go to your school's computer lab if something goes wrong!
 
