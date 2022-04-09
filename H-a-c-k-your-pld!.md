@@ -64,7 +64,7 @@ Be prepared to go to your school's computer lab and lie through your teeth about
 ### Create new user in windows
 1. Go to the login screen in windows
 2. Spam the shift key
-3. Type the following in the command prompt that pops up:
+3. Type the following in the command prompt that pops up in order to create a new user:
    ```sh
    net user /add <USER> <PASSWORD>
    net localgroup Administrators /add <USER>
