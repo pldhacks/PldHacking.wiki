@@ -6,10 +6,16 @@ Be prepared to go to your school's computer lab if something goes wrong!
 - A storage device with linux installed (there are many tutorials out there)
 - A PLD
 
-## Notes
-These steps are for booting linux once, not permenantly! Every step besides Configuration[3] must be repeated each run!
-
 ## Steps
+### Get the bitlocker recovery key
+Do this step if you do not want to repeatedly set up and reset the bios when switching between windows and linux, **or if you are hacking your PLD**!
+1. Open chrome in windows
+2. Sign in to microsoft via tinyurl.com/bitlockerK or account.activedirectory.windowsazure.com
+3. Click on the top-left icon and enter the "View Account" section.
+4. From there, enter `"My Devices"` from the sidebar at the left.
+5. Uncollapse the first device entry, and click `"View bitlocker keys"` -> `"Show recovery key"`
+6. Write down the bitlocker key, as you will need it later!
+
 ### Configuring the bios
 1. Restart the windows machine, and hold `F2` before the "Acer" screen appears (Or shutdown and start button, if you dont want to hack the pld)
 2. Enter the bios!
@@ -24,9 +30,10 @@ These steps are for booting linux once, not permenantly! Every step besides Conf
 4. Enable `"F12 Boot Menu"` in the `"Main"` tab to allow you to choose which device to boot from
 5. Disable `"Secure Boot"` under the `"Boot"` tab to allow you to boot from devices outside of the Sh*tdows:tm: drive built into the PLD.
 6. Select `"Exit saving changes"` under the `"Exit"` tab
-7. Go to the [booting section](#selecting-and-booting-linux)
+7. Skip to the [booting section](#selecting-and-booting-linux), if you did not get your bitlocker recovery key, **or you are hacking your pld**.
 
-Now, Windows will refuse to start, because of a bitlocker error (Can be fixed later by hacking the pld)
+### Satisfy bitlocker
+Now, Windows will refuse to start, because of a bitlocker error. It will ask for your recovery key. Type in the key that you previously retreived.
 
 ### Selecting and booting linux
 1. Hold down the `F12` button before the "Acer" screen appears
@@ -35,7 +42,10 @@ Now, Windows will refuse to start, because of a bitlocker error (Can be fixed la
      - Your linux install is broken. Try another distribution, or flash and boot from boot-repair linux on another USB drive to fix your linux drive's boot.
 3. Congrats! The grub screen should appear!
 
+**Go back to the PLD hacking section here, if you are hacking your pld!**
+
 ### How to boot windows again?
+(Skip this step if you have satisfied bitlocker!)
 1. Do the `F2` trick to get into the bios menu
    - Enter the password you previously set
 2. Select `"Load setup defaults"`
