@@ -35,7 +35,7 @@ Now, Windows will refuse to start, because of a bitlocker error (Can be fixed la
      - Your linux install is broken. Try another distribution, or flash and boot from boot-repair linux on another USB drive to fix your linux drive's boot.
 3. Congrats! The grub screen should appear!
 
-### How to boot windows again? (Not needed if bitlocker is disabled already)
+### How to boot windows again?
 1. Do the `F2` trick to get into the bios menu
    - Enter the password you previously set
 2. Select `"Load setup defaults"`
