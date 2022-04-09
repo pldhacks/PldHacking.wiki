@@ -1,1 +1,3 @@
-# A step-by-step guide to hack your PLD!
+```py
+raise NotImplementedException("My brain is dead and i will do it later lol")
+```
